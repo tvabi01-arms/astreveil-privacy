@@ -7,8 +7,10 @@
 <style>
 body{margin:0;background:#f6f8fb;color:#192636;font:17px/1.7 system-ui,sans-serif}main{max-width:780px;margin:40px auto;padding:32px;background:white;border-radius:16px}h1{font-size:36px;line-height:1.2}h2{font-size:23px;margin-top:32px}a{color:#075db2}small{color:#526274}.draft{padding:16px;background:#fff4d5;border:1px solid #e6c570;border-radius:8px}li{margin:8px 0}@media(max-width:600px){main{margin:0;padding:24px;border-radius:0}}
 </style>
+<link rel="canonical" href="https://ommidigital.com/hoverveil/privacy/">
 </head>
 <body><main>
+<p><strong>Our official privacy policy is now on <a href="https://ommidigital.com/hoverveil/privacy/">Ommi Digital</a>.</strong> If this page does not redirect, you can use that link. A copy is retained below.</p>
 <h1>HOVERVEIL Privacy Policy</h1>
 <p><small>Last updated: 3 December 2026</small></p>
 <p>This policy explains how information is handled in HOVERVEIL for Android. The child-ad restriction below starts with version 0.20.23 (build 34); earlier private test versions may still use the previous child-directed ad configuration. The developer publishes through tvabi01-arms. For privacy questions, contact <a href="mailto:tvabi01@gmail.com">tvabi01@gmail.com</a>.</p>
@@ -46,5 +48,10 @@ body{margin:0;background:#f6f8fb;color:#192636;font:17px/1.7 system-ui,sans-seri
 <p>We will update this policy when the game's handling of information changes, including when adding services or changing advertising, account or cloud-save features. The date above identifies the latest revision.</p>
 <h2>Contact</h2>
 <p>HOVERVEIL support and privacy enquiries: <a href="mailto:tvabi01@gmail.com">tvabi01@gmail.com</a>.</p>
-</main></body></html>
+</main><script>
+const officialPolicyUrl = "https://ommidigital.com/hoverveil/privacy/";
+fetch(officialPolicyUrl, {mode:"no-cors", credentials:"omit", cache:"no-store"})
+  .then(() => window.location.replace(officialPolicyUrl))
+  .catch(() => {});
+</script></body></html>
 
